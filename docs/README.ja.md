@@ -2,6 +2,8 @@
 
 [English](../README.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · **日本語**
 
+![ピクセルアニメーション：ファイルをコピーして一つずつ確認し、破損したものをコピーし直す](demo.gif)
+
 写真や思い出が詰まったディスクをコピーしました。すべて無事に届いたでしょうか。この小さなプログラムは、フォルダーやディスク全体をコピーし、その後コピーを読み直して全ファイルを確認します。
 
 ## 使い方

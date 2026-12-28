@@ -2,6 +2,8 @@
 
 [English](../README.md) · [Español](README.es.md) · [Português](README.pt.md) · **Français** · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · [日本語](README.ja.md)
 
+![Animation pixel : les fichiers sont copiés, chacun est vérifié et celui qui est endommagé est recopié](demo.gif)
+
 Vous avez copié un disque plein de photos et de souvenirs. Tout est-il arrivé intact ? Ce petit programme copie un dossier ou un disque entier, puis relit la copie et vérifie chaque fichier.
 
 ## Utilisation

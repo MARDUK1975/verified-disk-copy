@@ -2,6 +2,8 @@
 
 [English](../README.md) · **Español** · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · [日本語](README.ja.md)
 
+![Animación pixel: los archivos se copian, se revisa cada uno y el dañado se copia de nuevo](demo.gif)
+
 Copiaste un disco lleno de fotos y recuerdos. ¿Llegó todo bien? Este pequeño programa copia una carpeta o un disco completo, y después vuelve a leer la copia y revisa cada archivo.
 
 ## Cómo se usa

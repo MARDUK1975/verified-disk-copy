@@ -2,6 +2,8 @@
 
 [English](../README.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · **Deutsch** · [Italiano](README.it.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · [日本語](README.ja.md)
 
+![Pixel-Animation: Dateien werden kopiert, jede wird geprüft und eine beschädigte erneut kopiert](demo.gif)
+
 Du hast eine Festplatte voller Fotos und Erinnerungen kopiert. Ist alles unversehrt angekommen? Dieses kleine Programm kopiert einen Ordner oder eine ganze Festplatte, liest die Kopie danach erneut und prüft jede Datei.
 
 ## Verwendung

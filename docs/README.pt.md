@@ -2,6 +2,8 @@
 
 [English](../README.md) · [Español](README.es.md) · **Português** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · [日本語](README.ja.md)
 
+![Animação em pixel art: os arquivos são copiados, cada um é verificado e o danificado é copiado de novo](demo.gif)
+
 Você copiou um disco cheio de fotos e lembranças. Chegou tudo intacto? Este pequeno programa copia uma pasta ou um disco inteiro e depois relê a cópia e confere cada arquivo.
 
 ## Como usar

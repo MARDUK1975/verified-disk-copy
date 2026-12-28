@@ -2,6 +2,8 @@
 
 [English](../README.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Русский](README.ru.md) · **简体中文** · [日本語](README.ja.md)
 
+![像素动画：复制文件并逐一检查，损坏的文件会重新复制](demo.gif)
+
 您复制了一个装满照片和回忆的硬盘。所有文件都完好吗？这个小程序可以复制文件夹或整个硬盘，然后重新读取副本并检查每个文件。
 
 ## 使用方法
