@@ -2,6 +2,8 @@
 
 **English** · [Español](docs/README.es.md) · [Português](docs/README.pt.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md) · [Italiano](docs/README.it.md) · [Русский](docs/README.ru.md) · [简体中文](docs/README.zh.md) · [日本語](docs/README.ja.md)
 
+![Pixel animation: files are copied, each one is checked, and a damaged one is copied again](docs/demo.gif)
+
 You copied a disk full of photos and memories. Did everything arrive intact? This small program copies a folder or a whole disk, then re-reads the copy and checks every file.
 
 ## Use it
